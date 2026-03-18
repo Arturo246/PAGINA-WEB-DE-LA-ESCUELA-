@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBAED Lerdo 02 | Sitio Oficial</title>
+    <style>
+        /* Estilos Generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        /* Barra de Navegación */
+        nav {
+            background: #004a99; /* Azul institucional */
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00; /* Dorado institucional */
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1523050853063-9158946122a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Secciones */
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: #004a99;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">COBAED LERDO 02</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#oferta">Oferta Educativa</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <h1>Colegio de Bachilleres del Estado de Durango</h1>
+        <p>Formando jóvenes con excelencia y valores en Cd. Lerdo</p>
+    </header>
+
+    <section id="nosotros" class="container">
+        <h2>Nuestra Identidad</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Misión</h3>
+                <p>Brindar educación media superior de calidad que promueva el desarrollo integral de nuestros alumnos.</p>
+            </div>
+            <div class="card">
+                <h3>Visión</h3>
+                <p>Ser la institución líder en el estado por su innovación académica y compromiso social.</p>
+            </div>
+            <div class="card">
+                <h3>Valores</h3>
+                <p>Respeto, Responsabilidad, Honestidad y Compromiso.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="oferta" style="background: #e9ecef;">
+        <div class="container">
+            <h2>Capacitaciones para el Trabajo</h2>
+            <div class="grid">
+                <div class="card">
+                    <strong>Informática</strong>
+                    <p>Desarrollo de software y manejo de redes.</p>
+                </div>
+                <div class="card">
+                    <strong>Contabilidad</strong>
+                    <p>Gestión financiera y administrativa.</p>
+                </div>
+                <div class="card">
+                    <strong>Turismo</strong>
+                    <p>Servicios de hospitalidad y cultura.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="container">
+        <h2>Contacto</h2>
+        <div style="text-align: center;">
+            <p>📍 Dirección:Durango,Nogales,35150, Cd. Lerdo, Dgo.</p>
+            <p>📞 Teléfono: (871) 456-5912</p>
+            <p>📧 Email: contacto@cobaed02.edu.mx</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 COBAED Plantel 02 Lerdo - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
